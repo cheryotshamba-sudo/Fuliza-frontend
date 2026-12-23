@@ -1,362 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> APPLY NOW</title>
 
 <style>
-.feedback-section {
-    background: #f8fafc;
-    padding: 25px 14px;
-    margin-top: 20px;
-    overflow: hidden;
+@import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.feedback-heading {
-    font-size: 22px;
-    color: #172033;
-    font-weight: 700;
-    margin-bottom: 5px;
+
+body{
+    font-family:'Mali',cursive;
+    background:#E8F7EF;
+    color:#006B3F;
 }
 
-.feedback-subtitle {
-    font-family: Arial, sans-serif;
-    font-size: 15px;
-    color: #777;
-    margin-bottom: 25px;
+
+.container{
+    width:92%;
+    max-width:480px;
+    margin:auto;
+}
+header{
+    background:#00A651;
+    color:#fff;
+    padding:8px 0; 
+    overflow:hidden;
+    border-bottom:1px solid #00A651;
 }
 
-.feedback-window {
-    height: 420px;
-    overflow: hidden;
-    position: relative;
-    mask-image: linear-gradient(
-        to bottom,
-        transparent,
-        black 8%,
-        black 92%,
-        transparent
-    );
+    .logo{
+    width:100%;
+    text-align:center;
+    line-height:1;
 }
 
-.feedback-track {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    animation: scrollUp 30s linear infinite;
+.logo img{
+    width:100%;
+    max-width:390px;
+    height:300px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto;
+    border-radius:12px;
 }
 
-.feedback-window:active .feedback-track {
-    animation-play-state: paused;
+.brand{
+    width:100%;
+    font-size:20px;
+    font-weight:700;
+    text-align:left;
+    white-space:nowrap;
+    margin-bottom:10px;
+    color:#fff;
 }
 
-.feedback-card {
-    background: white;
-    border-radius: 17px;
-    padding: 20px 15px;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    box-shadow: 0 2px 8px rgba(0,0,0,.06);
-    border: 1px solid #edf0f0;
-    min-height: 125px;
+.notification{
+    background:white;
+    margin:18px 0;
+    padding:14px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    font-size:14px;
 }
 
-.avatar {
-    width: 65px;
-    height: 65px;
-    min-width: 65px;
-    border-radius: 50%;
-    background: #d5f4e5;
-    color: #087c4b;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 23px;
-    font-weight: 700;
+
+.hero{
+    background:white;
+    border-radius:14px;
+    padding:18px 16px; 
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.07);
+    margin-top:0; 
 }
 
-.feedback-content {
-    flex: 1;
-    min-width: 0;
+
+h1{
+    font-size:25px;
+    font-weight:700;
+    margin-bottom:15px;
+    color:#006B3F;
+    line-height:1.3;
 }
 
-.feedback-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 5px;
-    margin-bottom: 8px;
+.description{
+    color:#666;
+    font-family:Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    margin-bottom:24px;
+} 
+
+.btn{
+    display:block;
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:14px;
+    background:#00A651;
+    color:#fff;
+    font-family:'Mali',cursive;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    text-decoration:none;
+    text-align:center;
 }
 
-.customer-name {
-    font-size: 19px;
-    font-weight: 700;
-    color: #172033;
+.services{
+    margin-top:18px;
+    background:#fff;
+    padding:14px 16px; 
+    border-radius:14px;
+    border:1px solid #D0EBDD;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
 }
 
-.feedback-time {
-    color: #a0a6ad;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    white-space: nowrap;
+.services h2{
+    font-size:20px;
+    font-weight:700;
+    color:#006B3F;
+    margin-bottom:10px;
+} 
+
+.services p{
+    color:#666;
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+    font-size:14px;
+} 
+
+
+   footer{
+    text-align:center;
+    padding:14px 12px 20px;
+    color:#fff;
+    background:#00A651;
+    font-family:Arial,sans-serif;
+    font-size:12px;
+    line-height:1.8;
 }
 
-.customer-details {
-    font-family: Arial, sans-serif;
-    font-size: 15px;
-    color: #858b94;
-    margin-bottom: 10px;
+footer a{
+    color:#fff;
+    text-decoration:none;
 }
 
-.package-line {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 9px;
-}
-
-.package {
-    background: #e5f7ee;
-    color: #087c4b;
-    border-radius: 30px;
-    padding: 6px 11px;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.boosted {
-    color: #249e61;
-    font-family: Arial, sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-}
-
-.feedback-note {
-    text-align: center;
-    color: #999;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    margin-top: 20px;
-}
-
-@keyframes scrollUp {
-    from {
-        transform: translateY(0);
-    }
-    to {
-        transform: translateY(-50%);
-    }
-}
-
-@media (max-width: 380px) {
-    .customer-name {
-        font-size: 16px;
-    }
-
-    .feedback-time {
-        font-size: 11px;
-    }
-
-    .customer-details {
-        font-size: 13px;
-    }
-
-    .package {
-        font-size: 12px;
-    }
+footer .phone{
+    display:block;
+    margin-top:4px;
+    white-space:nowrap;
 }
 </style>
+    
+</head>
 
-<section class="feedback-section">
+<body>
 
-    <div class="feedback-heading">
-        Live Boosted Fuliza Limits
-    </div>
+<header>
+    <div class="container">
 
-    <p class="feedback-subtitle">
-        activity feed · Kenya
-    </p>
+        <div class="brand"></div>
 
-    <div class="feedback-window">
-
-        <div class="feedback-track">
-
-            <!-- SAMPLE ACTIVITY -->
-
-            <div class="feedback-card">
-                <div class="avatar">JC</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Joyce Chepkoech</span>
-                        <span class="feedback-time">3 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX0124 • Kericho
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Standard • KSh 10,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">AH</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Ali Hassan</span>
-                        <span class="feedback-time">17 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX5678 • Tana River
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Platinum • KSh 30,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">JK</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">James Kariuki</span>
-                        <span class="feedback-time">13 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        01XXXX6789 • Kirinyaga
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Ultimate • KSh 80,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">EB</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Eric Barasa</span>
-                        <span class="feedback-time">10 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX8901 • Bungoma
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Bronze • KSh 15,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">CM</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Catherine Muthoni</span>
-                        <span class="feedback-time">2 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        01XXXX4567 • Embu
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Gold • KSh 25,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- DUPLICATED FOR SEAMLESS LOOP -->
-
-            <div class="feedback-card">
-                <div class="avatar">JC</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Joyce Chepkoech</span>
-                        <span class="feedback-time">3 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX0124 • Kericho
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Standard • KSh 10,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">AH</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Ali Hassan</span>
-                        <span class="feedback-time">17 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX5678 • Tana River
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Platinum • KSh 30,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">JK</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">James Kariuki</span>
-                        <span class="feedback-time">13 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        01XXXX6789 • Kirinyaga
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Ultimate • KSh 80,000</span>
-                        <span class="boosted">Sample</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">EB</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Eric Barasa</span>
-                        <span class="feedback-time">10 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        07XXXX8901 • Bungoma
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Bronze • KSh 15,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="feedback-card">
-                <div class="avatar">CM</div>
-                <div class="feedback-content">
-                    <div class="feedback-top">
-                        <span class="customer-name">Catherine Muthoni</span>
-                        <span class="feedback-time">2 mins ago</span>
-                    </div>
-                    <div class="customer-details">
-                        01XXXX4567 • Embu
-                    </div>
-                    <div class="package-line">
-                        <span class="package">Gold • KSh 25,000</span>
-                        <span class="boosted"></span>
-                    </div>
-                </div>
-            </div>
-
+        <div class="logo">
+            <img src="logo.png" alt="Fulboost Logo">
         </div>
+
+    </div>
+</header> 
+
+<main class="container">
+
+    
+        
     </div>
 
-    <p class="feedback-note">
-         verified limit increases.
-    </p>
+    <section class="hero">
 
-</section>
+        <h1>Increase Your Fuliza Limit Online</h1>
+
+        <p class="description">
+            Check balances, view limits, pay activation fees, and manage your services easily 
+        </p>
+
+        <a href="verify.html" class="btn">
+    Increase Your Limit
+        </a> 
+
+    </section>
+
+    <section class="services">
+
+        <h2>Discover Our Services</h2>
+
+        <p>
+            Access your account, review available services,
+            track transactions, and manage your account
+            information conveniently and securely.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <a href="#">Terms &amp; Conditions</a> |
+    <a href="#">Privacy Policy</a> |
+    <a href="#">Support</a>
+
+    <br>
+
+    © 2026 Safaricom Fuliza Portal. For assistance, contact us at WhatsApp +254 722 000 000 
+
+</footer>
+
+</body>
+</html>
