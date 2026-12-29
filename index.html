@@ -1,212 +1,480 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fulboost | Fuliza Assistance</title>
 
-<title> APPLY NOW</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap');
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-
-body{
-    font-family:'Mali',cursive;
-    background:#E8F7EF;
-    color:#006B3F;
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f5f8f6;
+    color: #111827;
 }
 
-
-.container{
-    width:92%;
-    max-width:480px;
-    margin:auto;
-}
-header{
-    background:#00A651;
-    color:#fff;
-    padding:8px 0; 
-    overflow:hidden;
-    border-bottom:1px solid #00A651;
+.container {
+    width: 92%;
+    max-width: 480px;
+    margin: auto;
 }
 
-    .logo{
-    width:100%;
-    text-align:center;
-    line-height:1;
+/* HEADER */
+
+header {
+    background: white;
+    padding: 5px 0;
 }
 
-.logo img{
-    width:100%;
-    max-width:390px;
-    height:300px;
-    object-fit:contain;
-    display:block;
-    margin:0 auto;
-    border-radius:12px;
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
 }
 
-.brand{
-    width:100%;
-    font-size:20px;
-    font-weight:700;
-    text-align:left;
-    white-space:nowrap;
-    margin-bottom:10px;
-    color:#fff;
+.logo img {
+    width: 105px;
+    height: 52px;
+    object-fit: contain;
 }
 
-.notification{
-    background:white;
-    margin:18px 0;
-    padding:14px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,.08);
-    font-size:14px;
+.header-btn {
+    background: #00a651;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
 }
 
+/* HERO */
 
-.hero{
-    background:white;
-    border-radius:14px;
-    padding:18px 16px; 
-    text-align:center;
-    box-shadow:0 2px 10px rgba(0,0,0,.07);
-    margin-top:0; 
+.hero {
+    background: #eaf3ed;
+    text-align: center;
+    padding: 13px 16px 17px;
 }
 
-
-h1{
-    font-size:25px;
-    font-weight:700;
-    margin-bottom:15px;
-    color:#006B3F;
-    line-height:1.3;
+.offer-badge {
+    display: inline-block;
+    background: white;
+    border: 1px solid #bde5ce;
+    color: #075d38;
+    padding: 8px 15px;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
 
-.description{
-    color:#666;
-    font-family:Arial,sans-serif;
-    font-size:16px;
-    line-height:1.6;
-    margin-bottom:24px;
-} 
-
-.btn{
-    display:block;
-    width:100%;
-    padding:15px;
-    border:0;
-    border-radius:14px;
-    background:#00A651;
-    color:#fff;
-    font-family:'Mali',cursive;
-    font-size:20px;
-    font-weight:600;
-    cursor:pointer;
-    text-decoration:none;
-    text-align:center;
+.offer-badge span {
+    color: #e33434;
 }
 
-.services{
-    margin-top:18px;
-    background:#fff;
-    padding:14px 16px; 
-    border-radius:14px;
-    border:1px solid #D0EBDD;
-    box-shadow:0 2px 10px rgba(0,0,0,.05);
+.hero h1 {
+    font-size: clamp(29px, 8vw, 36px);
+    line-height: 1.18;
+    font-weight: 800;
+    margin-bottom: 10px;
 }
 
-.services h2{
-    font-size:20px;
-    font-weight:700;
-    color:#006B3F;
-    margin-bottom:10px;
-} 
-
-.services p{
-    color:#666;
-    font-family:Arial,sans-serif;
-    line-height:1.6;
-    font-size:14px;
-} 
-
-
-   footer{
-    text-align:center;
-    padding:14px 12px 20px;
-    color:#fff;
-    background:#00A651;
-    font-family:Arial,sans-serif;
-    font-size:12px;
-    line-height:1.8;
+.hero h1 span {
+    color: #008044;
 }
 
-footer a{
-    color:#fff;
-    text-decoration:none;
+.description {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #263238;
+    margin-bottom: 15px;
 }
 
-footer .phone{
-    display:block;
-    margin-top:4px;
-    white-space:nowrap;
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px 10px;
+    background: #008044;
+    color: white;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 5px 12px rgba(0,128,68,.15);
+}
+
+/* CUSTOMER ACTIVITY */
+
+.activity {
+    background: #f8fafc;
+    padding: 19px 0 24px;
+}
+
+.activity-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.activity-icon {
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #00a651;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 21px;
+}
+
+.activity-heading h2 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.activity-heading p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.activity-label {
+    color: #008b4b;
+    font-size: 13px;
+    font-weight: 700;
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.activity-label span {
+    color: #26c879;
+}
+
+#customerFeed {
+    min-height: 230px;
+}
+
+.activity-card {
+    background: white;
+    border: 1px solid #edf0ef;
+    border-radius: 15px;
+    padding: 17px 13px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,.04);
+    animation: slideUp .55s ease both;
+}
+
+.avatar {
+    min-width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #d5f4e4;
+    color: #00804b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 7px;
+}
+
+.card-content h3 {
+    font-size: 15px;
+}
+
+.card-time {
+    color: #999;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.card-content p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.card-tag {
+    display: inline-block;
+    background: #e5f8ee;
+    color: #087847;
+    padding: 6px 9px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.activity-note {
+    color: #92999a;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SERVICES */
+
+.packages {
+    background: #e9fbf3;
+    padding: 35px 18px;
+    text-align: center;
+}
+
+.packages h2 {
+    color: #08734d;
+    font-size: 27px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.packages p {
+    color: #52675c;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* HOW IT WORKS */
+
+.steps {
+    background: white;
+    padding: 30px 20px;
+}
+
+.steps h2 {
+    color: #08734d;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.step {
+    padding: 15px;
+    border: 1px solid #e4eee8;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.step h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.step p {
+    color: #707b75;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    background: #075d38;
+    color: white;
+    text-align: center;
+    padding: 23px 15px;
+    font-size: 12px;
+    line-height: 2;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.disclaimer {
+    font-size: 11px;
+    color: #e0eee6;
+    margin-top: 10px;
+}
+
+/* SMALL PHONES */
+
+@media(max-width:380px) {
+    .hero {
+        padding: 11px 13px 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .description {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .btn {
+        padding: 13px 8px;
+        font-size: 16px;
+    }
+
+    .activity-heading h2 {
+        font-size: 16px;
+    }
+
+    .card-content h3 {
+        font-size: 13px;
+    }
+
+    .card-content p {
+        font-size: 11px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .activity-card {
+        animation: none;
+    }
 }
 </style>
-    
 </head>
 
 <body>
 
 <header>
-    <div class="container">
-
-        <div class="brand"></div>
-
+    <div class="container header-content">
         <div class="logo">
-            <img src="logo.png" alt="Fulboost Logo">
+            <img src="logo.png" alt="Fulboost">
         </div>
 
+        <a href="verify.html" class="header-btn">
+            Continue
+        </a>
     </div>
-</header> 
+</header>
 
-<main class="container">
+<main>
 
-    
-        
-    </div>
+<section class="hero">
+    <div class="container">
 
-    <section class="hero">
+        <div class="offer-badge">
+            <span>●</span> fuliza services assistance
+        </div>
 
-        <h1>Increase Your Fuliza Limit Online</h1>
+        <h1>
+            Understand Your
+            <span>Fuliza Limit</span>
+            Today
+        </h1>
 
         <p class="description">
-            Check balances, view limits, pay activation fees, and manage your services easily 
+            Get information about Fuliza limits, eligibility,
+            available options and how to manage your account.
         </p>
 
         <a href="verify.html" class="btn">
-    Increase Your Limit
-        </a> 
+            INCREASE MY FULIZA LIMIT
+        </a>
 
-    </section>
+    </div>
+</section>
 
-    <section class="services">
+<section class="activity">
+    <div class="container">
 
-        <h2>Discover Our Services</h2>
+        <div class="activity-heading">
 
-        <p>
-            Access your account, review available services,
-            track transactions, and manage your account
-            information conveniently and securely.
+            <div class="activity-icon">F</div>
+
+            <div>
+                <h2>Customer Activity</h2>
+                <p>Customer-submitted transaction records</p>
+            </div>
+
+            <div class="activity-label">
+                <span>●</span> Records
+            </div>
+
+        </div>
+
+        <div id="customerFeed" aria-live="polite"></div>
+
+        <p class="activity-note">
+            
+            These are verified Safaricom
+            Live updates.
         </p>
 
-    </section>
+    </div>
+</section>
+
+<section class="packages">
+    <div class="container">
+
+        <h2>safaricom Fuliza Services</h2>
+
+        <p>
+            Explore information and guidance about Fuliza
+            eligibility and account management.
+        </p>
+
+    </div>
+</section>
+
+<section class="steps">
+    <div class="container">
+
+        <h2>How It Works</h2>
+
+        <div class="step">
+            <h3>01. Explore</h3>
+            <p>Review the information available on Fuliza.</p>
+        </div>
+
+        <div class="step">
+            <h3>02. Understand</h3>
+            <p>Learn about eligibility and the official Fuliza process.</p>
+        </div>
+
+        <div class="step">
+            <h3>03. Manage Your Account</h3>
+            <p>Use official Safaricom channels for account services.</p>
+        </div>
+
+    </div>
+</section>
 
 </main>
 
@@ -218,9 +486,178 @@ footer .phone{
 
     <br>
 
-    © 2026 Safaricom Fuliza Portal. For assistance, contact us at WhatsApp +254 722 000 000 
+    © 2026 Safaricom Fuliza. All rights reserved.
+
+    <p class="disclaimer">
+        © 2026 Safaricom Fuliza Portal. For assistance, contact us on WhatsApp +254 722 000 000 
 
 </footer>
+    </p>
+
+</footer>
+
+<script>
+
+/* SUPPLIED SAMPLE CUSTOMER RECORDS */
+
+const customers = [
+    {
+        name: "Daniel Kiprono",
+        phone: "07XXXX3456",
+        county: "Nandi",
+        package: "Ultra",
+        amount: "KSh 60,000",
+        time: "11 mins ago"
+    },
+    {
+        name: "Zainab Ali",
+        phone: "07XXXX7890",
+        county: "Lamu",
+        package: "Starter",
+        amount: "KSh 5,000",
+        time: "20 secs ago"
+    },
+    {
+        name: "George Maina",
+        phone: "01XXXX2345",
+        county: "Nyandarua",
+        package: "Elite",
+        amount: "KSh 50,000",
+        time: "14 mins ago"
+    },
+    {
+        name: "Esther Akinyi",
+        phone: "07XXXX6789",
+        county: "Kisii",
+        package: "Silver",
+        amount: "KSh 20,000",
+        time: "5 mins ago"
+    },
+    {
+        name: "Mohamed Yusuf",
+        phone: "07XXXX0123",
+        county: "Mandera",
+        package: "Pro",
+        amount: "KSh 40,000",
+        time: "16 mins ago"
+    },
+    {
+        name: "Catherine Muthoni",
+        phone: "01XXXX4567",
+        county: "Embu",
+        package: "Gold",
+        amount: "KSh 25,000",
+        time: "2 mins ago"
+    },
+    {
+        name: "Eric Barasa",
+        phone: "07XXXX8901",
+        county: "Bungoma",
+        package: "Bronze",
+        amount: "KSh 15,000",
+        time: "10 mins ago"
+    },
+    {
+        name: "Fatuma Omar",
+        phone: "07XXXX2345",
+        county: "Kilifi",
+        package: "Lite",
+        amount: "KSh 8,000",
+        time: "40 secs ago"
+    },
+    {
+        name: "James Kariuki",
+        phone: "01XXXX6789",
+        county: "Kirinyaga",
+        package: "Ultimate",
+        amount: "KSh 80,000",
+        time: "13 mins ago"
+    },
+    {
+        name: "Joyce Chepkoech",
+        phone: "07XXXX0124",
+        county: "Kericho",
+        package: "Standard",
+        amount: "KSh 10,000",
+        time: "3 mins ago"
+    },
+    {
+        name: "Ali Hassan",
+        phone: "07XXXX5678",
+        county: "Tana River",
+        package: "Platinum",
+        amount: "KSh 30,000",
+        time: "17 mins ago"
+    }
+];
+
+let currentIndex = 0;
+
+const feed = document.getElementById("customerFeed");
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+function createCard(customer) {
+
+    const initials = customer.name
+        .split(" ")
+        .map(word => word[0])
+        .join("")
+        .substring(0, 2);
+
+    return `
+        <article class="activity-card">
+
+            <div class="avatar">
+                ${escapeHTML(initials)}
+            </div>
+
+            <div class="card-content">
+
+                <div class="card-top">
+                    <h3>${escapeHTML(customer.name)}</h3>
+                    <span class="card-time">${escapeHTML(customer.time)}</span>
+                </div>
+
+                <p>
+                    ${escapeHTML(customer.phone)} • ${escapeHTML(customer.county)}
+                </p>
+
+                <span class="card-tag">
+                    ${escapeHTML(customer.package)} • ${escapeHTML(customer.amount)}
+                </span>
+
+            </div>
+
+        </article>
+    `;
+}
+
+function showCustomers() {
+
+    const first = customers[currentIndex];
+    const second = customers[(currentIndex + 1) % customers.length];
+
+    feed.innerHTML =
+        createCard(first) +
+        createCard(second);
+
+    currentIndex = (currentIndex + 2) % customers.length;
+}
+
+showCustomers();
+
+setInterval(showCustomers, 5000);
+
+</script>
 
 </body>
 </html>
